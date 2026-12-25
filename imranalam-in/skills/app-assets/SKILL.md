@@ -1,6 +1,6 @@
 ---
 name: app-assets
-description: Produce the complete Google Play and App Store submission kit for a mobile app in one pass: every screenshot size including Android foldables (framed and plain), icon, feature graphic, header images, localized listing text, all sorted into one identical folder per language, console answers (data safety, privacy label, content rating, export compliance, review notes) and upload steps. Use when the user says "app assets", "store assets", "store listing", "play store assets", "app store screenshots" or similar.
+description: "Produce the complete Google Play and App Store submission kit for a mobile app in one pass: every screenshot size including Android foldables (framed and plain), icon, feature graphic, header images, localized listing text, all sorted into one identical folder per language, console answers (data safety, privacy label, content rating, export compliance, review notes) and upload steps. Use when the user says \"app assets\", \"store assets\", \"store listing\", \"play store assets\", \"app store screenshots\" or similar."
 ---
 
 # App assets: the full store kit, in one go

@@ -1,6 +1,6 @@
 ---
 name: multi-app-screen
-description: Design and build an app's UI/UX so it works on every screen size, including iPhone, iPhone Duo (cover and unfolded inner display), iPad (portrait, landscape, Split View/Slide Over), Android phones, Android tablets and Android foldables (square 1:1 and wide 4:3 inner screens, the folded outer screen, book and tabletop posture, hinges), in both orientations and in RTL. Use when the user says "multi_app_screen", "multi app screen", "support all screen sizes", "iPad/tablet/fold friendly", "adaptive/responsive UI", or similar.
+description: "Design and build an app's UI/UX so it works on every screen size, including iPhone, iPhone Duo (cover and unfolded inner display), iPad (portrait, landscape, Split View/Slide Over), Android phones, Android tablets and Android foldables (square 1:1 and wide 4:3 inner screens, the folded outer screen, book and tabletop posture, hinges), in both orientations and in RTL. Use when the user says \"multi_app_screen\", \"multi app screen\", \"support all screen sizes\", \"iPad/tablet/fold friendly\", \"adaptive/responsive UI\", or similar."
 ---
 
 # multi_app_screen: one app, every screen

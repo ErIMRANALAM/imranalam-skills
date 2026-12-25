@@ -1,0 +1,20 @@
+{
+  "name": "imranalam-in",
+  "displayName": "imranalam.in",
+  "version": "1.0.3",
+  "description": "For app developers: complete store listing kits, layouts for every screen size, and promo carousels you can schedule.",
+  "author": {
+    "name": "Imran Alam",
+    "url": "https://imranalam.in"
+  },
+  "homepage": "https://github.com/ErIMRANALAM/imranalam-skills",
+  "license": "MIT",
+  "keywords": [
+    "app-store",
+    "google-play",
+    "screenshots",
+    "flutter",
+    "foldables",
+    "social-media"
+  ]
+}

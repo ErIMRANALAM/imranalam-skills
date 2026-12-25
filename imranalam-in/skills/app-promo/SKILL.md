@@ -1,6 +1,6 @@
 ---
 name: app-promo
-description: Make a promo carousel (banner slides) for any of the user's apps from its real screenshots, with the app icon, numbered features, a Google Play / App Store call to action, captions and hashtags, then schedule it on Instagram, X and the LinkedIn page through the Schedulr connector (MCP). Use when the user says "app promo", "promo banner", "promo post", "instagram carousel", "social media post for this app", "schedule a post for this app", or similar.
+description: "Make a promo carousel (banner slides) for any of the user's apps from its real screenshots, with the app icon, numbered features, a Google Play / App Store call to action, captions and hashtags, then schedule it on Instagram, X and the LinkedIn page through the Schedulr connector (MCP). Use when the user says \"app promo\", \"promo banner\", \"promo post\", \"instagram carousel\", \"social media post for this app\", \"schedule a post for this app\", or similar."
 ---
 
 # App promo: carousel, captions and scheduling in one go
