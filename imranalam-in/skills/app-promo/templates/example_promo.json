@@ -1,0 +1,53 @@
+{
+  "app": "YourApp",
+  "slug": "yourapp",
+  "icon": "icon.png",
+  "footer": ["© 2026 Your Company", "hello@example.com"],
+  "features": 12,
+  "images": {
+    "home": "screens/en__1_dashboard.png",
+    "history": "screens/en__2_history.png",
+    "add": "screens/en__3_add.png",
+    "reports": "screens/en__4_reports.png",
+    "loans": "screens/en__5_loans.png",
+    "dark": "screens/en__6_dark.png",
+    "hindi": "screens/hi__1_dashboard.png",
+    "spanish": "screens/es__1_dashboard.png",
+    "arabic": "screens/ar__1_dashboard.png",
+    "ipad": "screens/ipad_landscape.png"
+  },
+  "slides": [
+    {"type": "cover", "bg": "#0B3FB4", "fg": "#FFFFFF", "muted": "#DCE7FF",
+     "title": "Where did your money go this month?", "text": "12 YourApp features that help you find out.",
+     "crops": [{"img": "history", "box": [47, 968, 1157, 2055], "bleed": true, "margin": 30}]},
+    {"type": "pair", "count": "1–2", "bg": "#D42A22", "fg": "#FFFFFF", "parts": [
+      {"title": "Add an expense in seconds.", "crop": {"img": "add", "box": [0, 975, 1206, 1500]}},
+      {"title": "Set rent and salary to repeat.", "crop": {"img": "add", "box": [47, 1979, 1160, 2243]}}]},
+    {"type": "feature", "count": "3", "bg": "#FFA51F", "fg": "#1B1200",
+     "title": "Set a limit for each category.", "text": "YourApp warns you at 80%, and again when you go over.",
+     "crops": [{"img": "home", "box": [47, 1518, 1157, 2054]}]},
+    {"type": "feature", "count": "4", "bg": "#F2F2F7", "fg": "#0C1630", "muted": "#48536E", "size": 108,
+     "title": "See what takes the biggest share.", "text": "Every expense, sorted by category.",
+     "crops": [{"img": "reports", "box": [240, 955, 965, 1545], "width": 800, "radius": 0}]},
+    {"type": "pair", "count": "5–6", "bg": "#CFE0FF", "fg": "#0A2A78", "parts": [
+      {"title": "Remember who owes whom.", "crop": {"img": "loans", "box": [30, 634, 1176, 940]}},
+      {"title": "Get reminded until a bill is paid.", "crop": {"img": "ipad", "box": [470, 1592, 1679, 2058]}}]},
+    {"type": "list", "count": "7–9", "bg": "#070A12", "fg": "#FFFFFF", "muted": "#B9C3D9", "accent": "#6FA0FF",
+     "title": "Your money records stay on your phone.", "rows": [
+      ["7", "Works offline", "No account and no cloud sync"],
+      ["8", "Locks with a PIN", "Or your face or fingerprint"],
+      ["9", "Backs up to a file", "You choose where to keep it"]]},
+    {"type": "feature", "count": "10", "bg": "#FFFFFF", "fg": "#0C1630", "muted": "#48536E",
+     "title": "Use it in your own language.", "text": "12 languages, including these three.",
+     "crops": [{"img": "hindi", "box": [47, 832, 1157, 1080], "radius": 34}, {"img": "spanish", "box": [47, 832, 1157, 1080], "radius": 34}, {"img": "arabic", "box": [47, 832, 1157, 1080], "radius": 34}]},
+    {"type": "split", "count": "11", "bg": "#DDE6F7", "fg": "#0C1630", "title": "Light by day, dark by night.",
+     "crop": {"img": "home", "box": [0, 480, 1206, 2300], "bleed": true},
+     "right": {"bg": "#10182B", "fg": "#FFFFFF", "crop": {"img": "dark", "box": [0, 480, 1206, 2300], "bleed": true}}},
+    {"type": "feature", "count": "12", "bg": "#0B6B3F", "fg": "#FFFFFF", "size": 104,
+     "title": "Made for phones, tablets and foldables.",
+     "crops": [{"img": "ipad", "width": 1180, "radius": 34, "frame": true, "bleed": true}]},
+    {"type": "cta", "bg": "#0B3FB4", "fg": "#FFFFFF", "muted": "#DCE7FF",
+     "title": "Get YourApp. It’s free.", "text": "Search “YourApp” and install it today.",
+     "stores": ["play", "apple"], "note": "For Android, iPhone and iPad"}
+  ]
+}

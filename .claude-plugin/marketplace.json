@@ -1,0 +1,16 @@
+{
+  "name": "imranalam-in",
+  "owner": {
+    "name": "Imran Alam",
+    "url": "https://imranalam.in"
+  },
+  "description": "For app developers: complete store listing kits, layouts for every screen size, and promo carousels you can schedule.",
+  "plugins": [
+    {
+      "name": "imranalam-in",
+      "displayName": "imranalam.in",
+      "source": "./imranalam-in",
+      "description": "For app developers: complete store listing kits, layouts for every screen size, and promo carousels you can schedule."
+    }
+  ]
+}
